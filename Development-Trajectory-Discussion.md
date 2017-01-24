@@ -11,4 +11,7 @@
 
 # Development Aim
 ## Terranodo
-User-input-free import of multiple multi-layer files from a .zip archive.
+1. User-input-free import of multiple multi-layer files from a .zip archive.
+1. Handler to configure Mapproxy to serve geopackage tiles.
+1. Handler to configure Tegola to serve geopackage vector layers.
+
