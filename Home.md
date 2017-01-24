@@ -1,1 +1,1 @@
-Welcome to the django-osgeo-importer wiki!
+https://github.com/GeoNode/django-osgeo-importer/wiki/Development-Trajectory-Discussion
