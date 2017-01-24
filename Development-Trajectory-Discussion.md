@@ -4,5 +4,5 @@
   * Make single-layer import task?
   * Make task record status & id in UploadLayer instead of task caller?
   * Make task id/status separate table FK'ing both UploadLayer & geonode.layer.models.Layer?
-
+* Remove UploadLayer.name: this value is passed as 'layer' to handlers and abused as sometimes is a layer name, sometimes a path, sometimes a store:layer combo.
 * Modularizing the time handling so it doesn't need to be special-cased in so many places.
