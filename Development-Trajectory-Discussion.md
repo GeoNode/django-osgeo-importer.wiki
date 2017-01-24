@@ -11,4 +11,4 @@
 
 # Development Aim
 ## Terranodo
-User-free import of multiple multi-layer files from a .zip archive.
+User-input-free import of multiple multi-layer files from a .zip archive.
